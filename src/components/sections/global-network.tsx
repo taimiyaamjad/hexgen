@@ -1,4 +1,5 @@
 import { Card, CardContent } from "@/components/ui/card";
+import Image from "next/image";
 
 const GlowingDot = ({ top, left, color = 'primary' }: { top: string; left: string; color?: 'primary' | 'accent' }) => {
     const glowClass = color === 'primary' ? 'glow-blue' : 'glow-yellow';
@@ -29,9 +30,13 @@ export default function GlobalNetwork() {
           <p className="mt-4 text-lg text-muted-foreground">Deploy your server in a location near you for the lowest latency.</p>
         </div>
         <div className="relative aspect-video max-w-5xl mx-auto animate-fade-in-up" style={{animationDelay: '150ms'}}>
-           <svg className="w-full h-full" viewBox="0 0 1024 512" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <image href="/world-map.svg" x="0" y="0" height="100%" width="100%" />
-            </svg>
+           <Image 
+                src="/world-map.png" 
+                alt="World map"
+                fill
+                className="object-contain"
+                data-ai-hint="world map"
+            />
            <GlowingDot top="33%" left="49%" color="primary" />
            <GlowingDot top="52%" left="67%" color="accent" />
            <GlowingDot top="40%" left="25%" color="primary" />
