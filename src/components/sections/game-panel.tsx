@@ -1,0 +1,72 @@
+import Image from "next/image";
+import { CheckCircle } from "lucide-react";
+import { Card } from "../ui/card";
+
+const panelFeatures = [
+    "One-Click Plugin Installer",
+    "Full File Manager Access",
+    "Easy Egg Changer",
+    "Live Server Console",
+    "Automated Backups",
+    "Advanced Server Configuration"
+];
+
+export default function GamePanel() {
+  return (
+    <section className="py-16 md:py-24 bg-background">
+      <div className="container mx-auto max-w-7xl px-4">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-white">Powerful & Custom Game Panel</h2>
+          <p className="mt-4 text-lg text-muted-foreground">Manage your server with ease using our intuitive and feature-rich control panel.</p>
+        </div>
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+            <div>
+                 <Card className="overflow-hidden border-primary/20 shadow-lg shadow-primary/10">
+                     <Image
+                        src="https://placehold.co/800x600.png"
+                        alt="Game Panel Screenshot"
+                        width={800}
+                        height={600}
+                        className="object-cover w-full h-full transition-transform duration-500 hover:scale-105"
+                        data-ai-hint="dashboard computer"
+                    />
+                 </Card>
+            </div>
+            <div className="space-y-6">
+                <p className="text-lg text-muted-foreground">Our custom-built panel is designed for both novice and expert users, giving you full control over your server without the hassle.</p>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    {panelFeatures.map((feature, index) => (
+                        <li key={index} className="flex items-center gap-3">
+                            <CheckCircle className="w-5 h-5 text-accent" />
+                            <span className="text-white">{feature}</span>
+                        </li>
+                    ))}
+                </ul>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                     <Card className="overflow-hidden border-accent/20 shadow-lg shadow-accent/10">
+                        <Image
+                            src="https://placehold.co/400x300.png"
+                            alt="Panel Feature 1"
+                            width={400}
+                            height={300}
+                            className="object-cover w-full h-full transition-transform duration-500 hover:scale-105"
+                            data-ai-hint="file manager"
+                        />
+                     </Card>
+                     <Card className="overflow-hidden border-accent/20 shadow-lg shadow-accent/10">
+                        <Image
+                            src="https://placehold.co/400x300.png"
+                            alt="Panel Feature 2"
+                            width={400}
+                            height={300}
+                            className="object-cover w-full h-full transition-transform duration-500 hover:scale-105"
+                            data-ai-hint="server configuration"
+                        />
+                     </Card>
+                </div>
+            </div>
+        </div>
+      </div>
+    </section>
+  );
+}
