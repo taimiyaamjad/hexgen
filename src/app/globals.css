@@ -66,3 +66,27 @@
      box-shadow: 0 0 5px theme(colors.accent.DEFAULT), 0 0 10px theme(colors.accent.DEFAULT), 0 0 20px theme(colors.accent.DEFAULT);
   }
 }
+
+@layer utilities {
+  @keyframes slide-out-left {
+    from { transform: translateX(0); }
+    to { transform: translateX(-100%); }
+  }
+  @keyframes slide-out-right {
+    from { transform: translateX(0); }
+    to { transform: translateX(100%); }
+  }
+  @keyframes logo-fade-out {
+    from { opacity: 1; transform: scale(1); }
+    to { opacity: 0; transform: scale(0.5); }
+  }
+  .animate-gate-left {
+    animation: slide-out-left 1s ease-in-out forwards;
+  }
+  .animate-gate-right {
+    animation: slide-out-right 1s ease-in-out forwards;
+  }
+  .animate-logo-fade {
+    animation: logo-fade-out 0.5s ease-in-out forwards;
+  }
+}

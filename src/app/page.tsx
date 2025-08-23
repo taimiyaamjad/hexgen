@@ -6,20 +6,23 @@ import CreateServer from '@/components/sections/create-server';
 import GlobalNetwork from '@/components/sections/global-network';
 import GamePanel from '@/components/sections/game-panel';
 import Footer from '@/components/layout/footer';
+import GateAnimation from '@/components/layout/gate-animation';
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen flex-col">
-      <Header />
-      <main className="flex-1">
-        <Hero />
-        <ServicesCarousel />
-        <Features />
-        <CreateServer />
-        <GlobalNetwork />
-        <GamePanel />
-      </main>
-      <Footer />
-    </div>
+    <GateAnimation>
+      <div className="flex min-h-screen flex-col">
+        <Header />
+        <main className="flex-1">
+          <Hero />
+          <ServicesCarousel />
+          <Features />
+          <CreateServer />
+          <GlobalNetwork />
+          <GamePanel />
+        </main>
+        <Footer />
+      </div>
+    </GateAnimation>
   );
 }
