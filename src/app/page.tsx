@@ -7,6 +7,7 @@ import GlobalNetwork from '@/components/sections/global-network';
 import GamePanel from '@/components/sections/game-panel';
 import Footer from '@/components/layout/footer';
 import GateAnimation from '@/components/layout/gate-animation';
+import DiscordPromo from '@/components/sections/discord-promo';
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
           <Features />
           <CreateServer />
           <GlobalNetwork />
+          <DiscordPromo />
           <GamePanel />
         </main>
         <Footer />

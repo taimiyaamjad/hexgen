@@ -8,9 +8,9 @@ export default function CreateServer() {
       <div className="container mx-auto max-w-7xl px-4">
         <div className="grid lg:grid-cols-2 items-center gap-12">
             <div className="text-center lg:text-left">
-                <h2 className="text-3xl md:text-4xl font-bold text-white">Create your <br /><span className="text-primary">Dream</span> Minecraft server today!</h2>
+                <h2 className="text-3xl md:text-4xl font-bold text-white">Create your <br /><span className="text-primary">Dream</span> Server today!</h2>
                 <p className="mt-4 text-lg text-muted-foreground">
-                    Anyone can create his own Minecraft server easily, Change server configuration, change server version (Vanilla, Snapshot, Modpacks, Paper, Forge, Monial, Paper, Spigot...), change server egg or install plugins or mods whatever you want with our Minecraft hosting.
+                    Anyone can create their own Minecraft or VPS server easily. Change configurations, versions, install plugins or mods, or get full root access on a VPS. It's all possible with our powerful hosting.
                 </p>
                 <div className="mt-8">
                 <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold text-lg shadow-lg shadow-primary/30 transition-all duration-300 transform hover:scale-105">
