@@ -53,6 +53,7 @@ export default function Footer() {
         </div>
         <div className="mt-12 border-t border-border/40 pt-8 text-center text-muted-foreground">
           <p>&copy; {new Date().getFullYear()} Aura Nodes. All rights reserved.</p>
+          <p className="text-sm mt-2">Designed by Zenova (Taimiya Amjad)</p>
         </div>
       </div>
     </footer>
