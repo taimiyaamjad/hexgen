@@ -1,6 +1,6 @@
 import AuthForm from "@/components/auth/auth-form";
 import Link from 'next/link';
-import { Gem } from 'lucide-react';
+import { Orbit } from 'lucide-react';
 
 export default function LoginPage() {
   return (
@@ -8,8 +8,8 @@ export default function LoginPage() {
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
             <Link href="/" className="flex items-center justify-center gap-2 mb-4">
-                <Gem className="h-10 w-10 text-primary" />
-                <span className="text-3xl font-bold tracking-tighter text-white">Zenith Nodes</span>
+                <Orbit className="h-10 w-10 text-primary" />
+                <span className="text-3xl font-bold tracking-tighter text-white">Aura Nodes</span>
             </Link>
             <h1 className="text-2xl font-bold text-white">Welcome Back</h1>
             <p className="text-muted-foreground">Sign in to manage your servers.</p>

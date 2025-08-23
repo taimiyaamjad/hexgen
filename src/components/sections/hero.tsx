@@ -12,7 +12,7 @@ export default function Hero() {
             <div className="h-56 bg-gradient-to-br from-primary to-blue-400 blur-[106px] dark:from-blue-700"></div>
             <div className="h-32 bg-gradient-to-r from-cyan-400 to-sky-300 blur-[106px] dark:to-indigo-600"></div>
         </div>
-      <div className="container mx-auto max-w-7xl px-4 text-center relative z-10">
+      <div className="container mx-auto max-w-7xl px-4 text-center relative z-10 animate-fade-in-up">
         <div className="flex justify-center items-center gap-4">
             <Button variant="outline" size="icon" className="rounded-full bg-card/50">
                 <ChevronLeft />
@@ -25,7 +25,7 @@ export default function Hero() {
             </Button>
         </div>
         <p className="mt-4 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto">
-          GB Nodes Provides Most Cost Effective Yet Extremley Powerful & Best Minecraft Hosting Services
+          Aura Nodes Provides Most Cost Effective Yet Extremley Powerful & Best Minecraft Hosting Services
         </p>
         <div className="mt-8">
             <p className="text-muted-foreground">Servers start at</p>

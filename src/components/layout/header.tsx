@@ -15,23 +15,13 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { LifeBuoy, LogOut, Menu, Server } from "lucide-react";
-import { Sheet, SheetContent, SheetTrigger } from "../ui/sheet";
+import { LifeBuoy, LogOut, Menu, Orbit, Server } from "lucide-react";
+import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "../ui/sheet";
 
 const Logo = () => (
     <Link href="/" className="flex items-center gap-2">
-        <svg
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 48 48"
-            className="h-10 w-10"
-        >
-            <path
-            fill="#3b82f6"
-            d="M24,4A20,20,0,1,0,44,24,20,20,0,0,0,24,4Zm-4,28H16V16h4Zm8,0H24V16h4Z"
-            />
-            <path fill="#fde047" d="M32 32H28V16h4z" />
-        </svg>
-        <span className="text-2xl font-bold tracking-tighter text-white">GB Nodes</span>
+        <Orbit className="h-10 w-10 text-primary animate-spin-slow" />
+        <span className="text-2xl font-bold tracking-tighter text-white">Aura Nodes</span>
     </Link>
 );
 
@@ -111,6 +101,7 @@ export default function Header() {
                 </Button>
             </SheetTrigger>
             <SheetContent side="left">
+                <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
                  <nav className="grid gap-4 text-lg font-medium mt-8">
                     <Link href="#features" className="text-muted-foreground hover:text-white">Features</Link>
                     <Link href="#pricing" className="text-muted-foreground hover:text-white">Pricing</Link>
