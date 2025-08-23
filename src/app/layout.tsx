@@ -2,12 +2,16 @@ import type { Metadata } from 'next';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 import { AuthProvider } from '@/hooks/use-auth';
+import { Inter } from 'next/font/google'
+
+const inter = Inter({ subsets: ['latin'] })
+
 
 export const metadata: Metadata = {
-  title: 'Zenith Nodes - Premium Minecraft Hosting',
+  title: 'GB Nodes - Premium Minecraft Hosting',
   description:
-    'High-performance Minecraft server hosting with NVMe SSDs, DDoS protection, and instant setup. Starting from $0.9/GB RAM. Join Zenith Nodes today!',
-  keywords: ['Minecraft hosting', 'server hosting', 'game hosting', 'vps hosting', 'Zenith Nodes'],
+    'High-performance Minecraft server hosting with NVMe SSDs, DDoS protection, and instant setup. Starting from $0.9/GB RAM. Join GB Nodes today!',
+  keywords: ['Minecraft hosting', 'server hosting', 'game hosting', 'vps hosting', 'GB Nodes'],
 };
 
 export default function RootLayout({
@@ -17,12 +21,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
-      </head>
-      <body className="font-body bg-[#0A0A0A] antialiased">
+      <body className={`${inter.className} bg-background antialiased`}>
         <AuthProvider>
           {children}
           <Toaster />

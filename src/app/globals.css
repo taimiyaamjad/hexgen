@@ -4,48 +4,48 @@
 
 @layer base {
   :root {
-    --background: 240 10% 3.9%;
+    --background: 224 71% 4%;
     --foreground: 0 0% 98%;
-    --card: 240 10% 3.9%;
+    --card: 225 31% 12%;
     --card-foreground: 0 0% 98%;
-    --popover: 240 10% 3.9%;
+    --popover: 224 71% 4%;
     --popover-foreground: 0 0% 98%;
-    --primary: 270 100% 50%;
-    --primary-foreground: 270 85% 96%;
-    --secondary: 240 3.7% 15.9%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 225 31% 12%;
     --secondary-foreground: 0 0% 98%;
-    --muted: 240 3.7% 15.9%;
-    --muted-foreground: 240 5% 64.9%;
-    --accent: 180 100% 50%;
-    --accent-foreground: 180 100% 10%;
-    --destructive: 0 62.8% 30.6%;
+    --muted: 225 31% 12%;
+    --muted-foreground: 220 13% 69%;
+    --accent: 49 95% 58%;
+    --accent-foreground: 224 71% 4%;
+    --destructive: 0 63% 31%;
     --destructive-foreground: 0 0% 98%;
-    --border: 240 3.7% 15.9%;
-    --input: 240 3.7% 15.9%;
-    --ring: 180 100% 50%;
+    --border: 217 91% 60%;
+    --input: 225 31% 12%;
+    --ring: 217 91% 60%;
     --radius: 0.5rem;
   }
 
   .dark {
-    --background: 240 10% 3.9%;
+    --background: 224 71% 4%;
     --foreground: 0 0% 98%;
-    --card: 240 10% 3.9%;
+    --card: 225 31% 12%;
     --card-foreground: 0 0% 98%;
-    --popover: 240 10% 3.9%;
+    --popover: 224 71% 4%;
     --popover-foreground: 0 0% 98%;
-    --primary: 270 100% 50%;
-    --primary-foreground: 270 85% 96%;
-    --secondary: 240 3.7% 15.9%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 225 31% 12%;
     --secondary-foreground: 0 0% 98%;
-    --muted: 240 3.7% 15.9%;
-    --muted-foreground: 240 5% 64.9%;
-    --accent: 180 100% 50%;
-    --accent-foreground: 180 100% 10%;
-    --destructive: 0 62.8% 30.6%;
+    --muted: 225 31% 12%;
+    --muted-foreground: 220 13% 69%;
+    --accent: 49 95% 58%;
+    --accent-foreground: 224 71% 4%;
+    --destructive: 0 63% 31%;
     --destructive-foreground: 0 0% 98%;
-    --border: 240 3.7% 15.9%;
-    --input: 240 3.7% 15.9%;
-    --ring: 180 100% 50%;
+    --border: 217 91% 60%;
+    --input: 225 31% 12%;
+    --ring: 217 91% 60%;
   }
 }
 
@@ -59,10 +59,10 @@
 }
 
 @layer utilities {
-  .glow-purple {
+  .glow-blue {
     box-shadow: 0 0 5px theme(colors.primary.DEFAULT), 0 0 10px theme(colors.primary.DEFAULT), 0 0 20px theme(colors.primary.DEFAULT);
   }
-  .glow-accent {
+  .glow-yellow {
      box-shadow: 0 0 5px theme(colors.accent.DEFAULT), 0 0 10px theme(colors.accent.DEFAULT), 0 0 20px theme(colors.accent.DEFAULT);
   }
 }
