@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
@@ -21,24 +21,17 @@ const services = [
 
 export default function Hero() {
   const [currentService, setCurrentService] = useState(0);
-  const [isAnimating, setIsAnimating] = useState(false);
 
   const handleNext = () => {
-    if (isAnimating) return;
-    setIsAnimating(true);
     setCurrentService((prev) => (prev + 1) % services.length);
-    setTimeout(() => setIsAnimating(false), 500); 
   };
 
   const handlePrev = () => {
-     if (isAnimating) return;
-    setIsAnimating(true);
     setCurrentService((prev) => (prev - 1 + services.length) % services.length);
-    setTimeout(() => setIsAnimating(false), 500);
   };
 
   return (
-    <section className="relative py-20 md:py-32 overflow-hidden bg-background">
+    <section className="relative py-20 md:py-32 bg-background overflow-x-clip">
         <div 
             aria-hidden="true" 
             className="absolute inset-0 top-[-10rem] grid grid-cols-2 -space-x-52 opacity-20"
@@ -51,13 +44,15 @@ export default function Hero() {
             <Button variant="outline" size="icon" className="rounded-full bg-card/50" onClick={handlePrev}>
                 <ChevronLeft />
             </Button>
-            <div className="relative w-[450px] md:w-[700px] overflow-hidden h-[50px] md:h-[72px]">
+            <div className="relative w-[300px] sm:w-[450px] md:w-[700px] h-[50px] md:h-[72px] overflow-hidden">
                  {services.map((service, index) => (
                     <h1 key={index} className={cn(
                         "absolute w-full text-4xl md:text-6xl font-bold tracking-tighter text-white transition-transform duration-500 ease-in-out",
-                        {'transform translate-x-0': index === currentService},
-                        {'transform -translate-x-full': index < currentService},
-                        {'transform translate-x-full': index > currentService}
+                        {
+                          'transform translate-x-0': index === currentService,
+                          'transform -translate-x-full': index < currentService,
+                          'transform translate-x-full': index > currentService,
+                        }
                     )}>
                         {service.title}
                     </h1>
@@ -76,9 +71,11 @@ export default function Hero() {
                  {services.map((service, index) => (
                     <div key={index} className={cn(
                         "absolute w-full transition-transform duration-500 ease-in-out",
-                         {'transform translate-x-0': index === currentService},
-                        {'transform -translate-x-full': index < currentService},
-                        {'transform translate-x-full': index > currentService}
+                        {
+                          'transform translate-x-0': index === currentService,
+                          'transform -translate-x-full': index < currentService,
+                          'transform translate-x-full': index > currentService,
+                        }
                     )}>
                         <p className="text-5xl font-bold text-white my-2">{service.price}</p>
                         <p className="text-muted-foreground">{service.period}</p>
