@@ -31,7 +31,7 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative py-20 md:py-32 bg-background overflow-x-clip">
+    <section className="relative py-20 md:py-32 bg-background overflow-hidden">
         <div 
             aria-hidden="true" 
             className="absolute inset-0 top-[-10rem] grid grid-cols-2 -space-x-52 opacity-20"
@@ -44,14 +44,14 @@ export default function Hero() {
             <Button variant="outline" size="icon" className="rounded-full bg-card/50" onClick={handlePrev}>
                 <ChevronLeft />
             </Button>
-            <div className="relative w-[300px] sm:w-[450px] md:w-[700px] h-[50px] md:h-[72px] overflow-hidden">
+            <div className="relative w-full h-[50px] md:h-[72px] overflow-hidden flex items-center justify-center">
                  {services.map((service, index) => (
                     <h1 key={index} className={cn(
-                        "absolute w-full text-4xl md:text-6xl font-bold tracking-tighter text-white transition-transform duration-500 ease-in-out",
+                        "absolute w-full text-4xl md:text-6xl font-bold tracking-tighter text-white transition-all duration-300 ease-in-out",
                         {
-                          'transform translate-x-0': index === currentService,
-                          'transform -translate-x-full': index < currentService,
-                          'transform translate-x-full': index > currentService,
+                          'opacity-100 transform-none': index === currentService,
+                          'opacity-0 -translate-x-4': index < currentService,
+                          'opacity-0 translate-x-4': index > currentService,
                         }
                     )}>
                         {service.title}
@@ -70,11 +70,10 @@ export default function Hero() {
             <div className="relative h-[60px] overflow-hidden">
                  {services.map((service, index) => (
                     <div key={index} className={cn(
-                        "absolute w-full transition-transform duration-500 ease-in-out",
+                        "absolute w-full transition-all duration-300 ease-in-out",
                         {
-                          'transform translate-x-0': index === currentService,
-                          'transform -translate-x-full': index < currentService,
-                          'transform translate-x-full': index > currentService,
+                          'opacity-100 transform-none': index === currentService,
+                          'opacity-0 -translate-y-2': index !== currentService,
                         }
                     )}>
                         <p className="text-5xl font-bold text-white my-2">{service.price}</p>
