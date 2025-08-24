@@ -8,12 +8,12 @@ import { cn } from '@/lib/utils';
 
 const services = [
     { 
-        title: "Minecraft Hosting",
+        title: "Minecraft",
         price: "$0.9",
         period: "per /GB RAM"
     },
     { 
-        title: "VPS Hosting",
+        title: "VPS",
         price: "$15",
         period: "per /mo"
     }
