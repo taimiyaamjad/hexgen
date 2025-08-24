@@ -31,7 +31,7 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative py-20 md:py-32 bg-background overflow-hidden">
+    <section className="relative py-20 md:py-32 bg-background">
         <div 
             aria-hidden="true" 
             className="absolute inset-0 top-[-10rem] grid grid-cols-2 -space-x-52 opacity-20"
