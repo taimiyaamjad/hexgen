@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
@@ -27,7 +27,7 @@ export default function Hero() {
     if (isAnimating) return;
     setIsAnimating(true);
     setCurrentService((prev) => (prev + 1) % services.length);
-    setTimeout(() => setIsAnimating(false), 500);
+    setTimeout(() => setIsAnimating(false), 500); 
   };
 
   const handlePrev = () => {
