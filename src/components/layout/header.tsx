@@ -102,7 +102,10 @@ export default function Header() {
             </SheetTrigger>
             <SheetContent side="left">
                 <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
-                 <nav className="grid gap-4 text-lg font-medium mt-8">
+                <div className="mb-8">
+                    <Logo />
+                </div>
+                 <nav className="grid gap-4 text-lg font-medium">
                     <Link href="#features" className="text-muted-foreground hover:text-white">Features</Link>
                     <Link href="#pricing" className="text-muted-foreground hover:text-white">Pricing</Link>
                     <Link href="#support" className="text-muted-foreground hover:text-white">Support</Link>
