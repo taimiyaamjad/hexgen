@@ -15,8 +15,8 @@ const PersonalizedServerTipsInputSchema = z.object({
   userBehavior: z
     .string()
     .describe(
-      'Description of the user website behavior, including pages visited, buttons clicked, and any other relevant actions.
-      For example: The user visited the pricing page and clicked on the "Buy Now" button for the Premium plan. They also viewed the FAQ page.'
+      `Description of the user website behavior, including pages visited, buttons clicked, and any other relevant actions.
+      For example: The user visited the pricing page and clicked on the "Buy Now" button for the Premium plan. They also viewed the FAQ page.`
     ),
 });
 export type PersonalizedServerTipsInput = z.infer<typeof PersonalizedServerTipsInputSchema>;
