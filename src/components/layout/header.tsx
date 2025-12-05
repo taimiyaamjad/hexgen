@@ -109,7 +109,7 @@ export default function Header() {
                     <Link href="#features" className="text-muted-foreground hover:text-white">Features</Link>
                     <Link href="#pricing" className="text-muted-foreground hover:text-white">Pricing</Link>
                     <Link href="#support" className="text-muted-foreground hover:text-white">Support</Link>
-                     { !user && <Link href="https://vm.hexgen.shop" target="_blank" rel="noopener noreferrer" className="mt-4"><Button className="w-full">Login</Button></Link> }
+                     { !user && <Link href="https://panel.hexgen.shop" target="_blank" rel="noopener noreferrer" className="mt-4"><Button className="w-full">Login</Button></Link> }
                 </nav>
             </SheetContent>
            </Sheet>
