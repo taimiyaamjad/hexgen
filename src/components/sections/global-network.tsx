@@ -15,8 +15,8 @@ const GlowingDot = ({ top, left, color = 'primary' }: { top: string; left: strin
 };
 
 const locations = [
-    { name: "Germany", top: "33%", left: "49%" },
-    { name: "Belgium", top: "35%", left: "47%" },
+    { name: "Germany", top: "33%", left: "53%" },
+    { name: "Belgium", top: "35%", left: "51%" },
     { name: "India", top: "52%", left: "67%" },
     { name: "Taiwan", top: "48%", left: "80%" },
     { name: "USA (East)", top: "40%", left: "25%" },
@@ -39,11 +39,11 @@ export default function GlobalNetwork() {
                 objectFit="contain"
                 data-ai-hint="world map"
             />
-           <GlowingDot top="33%" left="49%" color="primary" />
-           <GlowingDot top="35%" left="47%" color="accent" />
+           <GlowingDot top="33%" left="53%" color="primary" /> 
+           <GlowingDot top="35%" left="51%" color="accent" /> 
            <GlowingDot top="52%" left="67%" color="accent" />
-           <GlowingDot top="48%" left="80%" color="primary" />
-           <GlowingDot top="40%" left="25%" color="primary" />
+           <GlowingDot top="48%" left="80%" color="primary" /> 
+           <GlowingDot top="40%" left="25%" color="primary" /> 
            <GlowingDot top="42%" left="18%" color="accent" />
         </div>
         <div className="grid grid-cols-2 lg:grid-cols-6 gap-8 mt-12">
