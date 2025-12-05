@@ -45,7 +45,7 @@ export default function GamePanel() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                      <Card className="overflow-hidden border-accent/20 shadow-lg shadow-accent/10">
                         <Image
-                            src="https://placehold.co/400x300.png"
+                            src="https://images.unsplash.com/photo-1594845222818-9097c52dabb5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxNaW5lY3JhZnQlMjB8ZW58MHx8fHwxNzY0OTM3NDM0fDA&ixlib=rb-4.1.0&q=80&w=1080"
                             alt="Panel Feature 1"
                             width={400}
                             height={300}
