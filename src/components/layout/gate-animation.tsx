@@ -46,7 +46,7 @@ export default function GateAnimation({ children }: { children: React.ReactNode 
             isLogoFading ? "animate-logo-fade" : "opacity-100"
           )}>
             <Orbit className="h-16 w-16 text-white animate-spin-slow" />
-            <span className="text-5xl font-bold tracking-tighter text-white">Aura Nodes</span>
+            <span className="text-5xl font-bold tracking-tighter text-white">HexGen</span>
         </div>
 
         <div className={cn(

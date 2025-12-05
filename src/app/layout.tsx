@@ -8,10 +8,10 @@ const inter = Inter({ subsets: ['latin'] })
 
 
 export const metadata: Metadata = {
-  title: 'Aura Nodes - Premium Minecraft Hosting',
+  title: 'HexGen - Premium Minecraft Hosting',
   description:
-    'High-performance Minecraft server hosting with NVMe SSDs, DDoS protection, and instant setup. Starting from $0.9/GB RAM. Join Aura Nodes today!',
-  keywords: ['Minecraft hosting', 'server hosting', 'game hosting', 'vps hosting', 'Aura Nodes'],
+    'High-performance Minecraft server hosting with NVMe SSDs, DDoS protection, and instant setup. Starting from $0.9/GB RAM. Join HexGen today!',
+  keywords: ['Minecraft hosting', 'server hosting', 'game hosting', 'vps hosting', 'HexGen'],
 };
 
 export default function RootLayout({

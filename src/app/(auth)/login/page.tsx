@@ -9,7 +9,7 @@ export default function LoginPage() {
         <div className="text-center mb-8">
             <Link href="/" className="flex items-center justify-center gap-2 mb-4">
                 <Orbit className="h-10 w-10 text-primary" />
-                <span className="text-3xl font-bold tracking-tighter text-white">Aura Nodes</span>
+                <span className="text-3xl font-bold tracking-tighter text-white">HexGen</span>
             </Link>
             <h1 className="text-2xl font-bold text-white">Welcome Back</h1>
             <p className="text-muted-foreground">Sign in to manage your servers.</p>

@@ -21,7 +21,7 @@ import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "../ui/sheet";
 const Logo = () => (
     <Link href="/" className="flex items-center gap-2">
         <Orbit className="h-10 w-10 text-primary animate-spin-slow" />
-        <span className="text-2xl font-bold tracking-tighter text-white">Aura Nodes</span>
+        <span className="text-2xl font-bold tracking-tighter text-white">HexGen</span>
     </Link>
 );
 

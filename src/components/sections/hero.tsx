@@ -62,7 +62,7 @@ export default function Hero() {
             </Button>
         </div>
         <p className="mt-4 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto">
-          Aura Nodes Provides Most Cost Effective Yet Extremley Powerful & Best Hosting Services
+          HexGen Provides Most Cost Effective Yet Extremley Powerful & Best Hosting Services
         </p>
         <div className="mt-8">
             <p className="text-muted-foreground">Servers start at</p>
