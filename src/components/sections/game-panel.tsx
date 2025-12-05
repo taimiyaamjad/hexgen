@@ -23,7 +23,7 @@ export default function GamePanel() {
             <div>
                  <Card className="overflow-hidden border-primary/20 shadow-lg shadow-primary/10">
                      <Image
-                        src="https://placehold.co/800x600.png"
+                        src="https://images.unsplash.com/photo-1684514038272-d0476d13b7fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkYXRhYmFzZSUyMGRhcmt8ZW58MHx8fHwxNzY0OTM3Mzg1fDA&ixlib=rb-4.1.0&q=80&w=1080"
                         alt="Game Panel Screenshot"
                         width={800}
                         height={600}
