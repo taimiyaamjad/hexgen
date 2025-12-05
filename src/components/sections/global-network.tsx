@@ -16,7 +16,9 @@ const GlowingDot = ({ top, left, color = 'primary' }: { top: string; left: strin
 
 const locations = [
     { name: "Germany", top: "33%", left: "49%" },
+    { name: "Belgium", top: "35%", left: "47%" },
     { name: "India", top: "52%", left: "67%" },
+    { name: "Taiwan", top: "48%", left: "80%" },
     { name: "USA (East)", top: "40%", left: "25%" },
     { name: "USA (West)", top: "42%", left: "18%" },
 ];
@@ -38,11 +40,13 @@ export default function GlobalNetwork() {
                 data-ai-hint="world map"
             />
            <GlowingDot top="33%" left="49%" color="primary" />
+           <GlowingDot top="35%" left="47%" color="accent" />
            <GlowingDot top="52%" left="67%" color="accent" />
+           <GlowingDot top="48%" left="80%" color="primary" />
            <GlowingDot top="40%" left="25%" color="primary" />
            <GlowingDot top="42%" left="18%" color="accent" />
         </div>
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 mt-12">
+        <div className="grid grid-cols-2 lg:grid-cols-6 gap-8 mt-12">
             {locations.map((loc, index) => (
                 <div key={loc.name} className="animate-fade-in-up" style={{ animationDelay: `${index * 150 + 300}ms` }}>
                     <Card className="bg-background border-border/60 text-center hover:-translate-y-2 transition-transform duration-300">
